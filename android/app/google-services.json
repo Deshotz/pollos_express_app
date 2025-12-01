@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957825546692",
+    "project_id": "pollos-express-dca31",
+    "storage_bucket": "pollos-express-dca31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957825546692:android:804972c347690fa07f8c91",
+        "android_client_info": {
+          "package_name": "com.example.pollos_express_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgxKDrlEElFnWpiUp-HTst_12G0xhv2iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
